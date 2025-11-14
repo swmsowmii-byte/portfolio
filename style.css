@@ -1,0 +1,81 @@
+/* ======== General Styles ======== */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  background-color: #f9f9f9;
+}
+
+h1, h2 {
+  color: #222;
+}
+
+/* ======== Header and Navigation ======== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: #0078ff;
+}
+
+.navbar a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #555;
+  font-weight: 500;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  color: #0078ff;
+}
+
+/* ======== Hero Section ======== */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: #e8f1ff;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+}
+
+.hero span {
+  color: #0078ff;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 25px;
+  background: #0078ff;
+  color: #fff;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: #005fcc;
+}
+
+/* ======== Services Section ======== */
+.services {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.services h2 {
+  margin-bottom: 30px;
+}
+
+.service-container {
+  displ
